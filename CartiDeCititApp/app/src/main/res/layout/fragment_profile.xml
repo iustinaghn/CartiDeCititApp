@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF0F0"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Spațiu de sus pentru centrare -->
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="60dp" />
+
+        <!-- Salut cu nume -->
+        <TextView
+            android:id="@+id/tvUserName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="👋 Salut, [nume]!"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Preferințe în card alb -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@android:color/white"
+            android:padding="16dp"
+            android:elevation="4dp"
+            android:layout_marginBottom="32dp"
+            android:backgroundTint="#FFFFFF"
+            android:clipToOutline="true">
+
+            <TextView
+                android:id="@+id/tvThemePref"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🌗 Tema: Light"
+                android:textSize="18sp"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/tvGenrePref"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📚 Gen preferat: Fantasy"
+                android:textSize="18sp" />
+        </LinearLayout>
+
+        <!-- Buton preferințe -->
+        <Button
+            android:id="@+id/btnEditPreferences"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="✏️ Modifică preferințele"
+            android:layout_marginBottom="12dp"
+            android:backgroundTint="#6200EE"
+            android:textColor="@android:color/white" />
+
+        <!-- Buton logout -->
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔓 Logout"
+            android:backgroundTint="@android:color/holo_red_dark"
+            android:textColor="@android:color/white" />
+
+        <!-- Spațiu de jos -->
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="40dp" />
+    </LinearLayout>
+</ScrollView>

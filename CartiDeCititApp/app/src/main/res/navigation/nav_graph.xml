@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/welcomeFragment">
+
+    <fragment
+        android:id="@+id/welcomeFragment"
+        android:name="com.example.cartidecititapp.WelcomeFragment"
+        android:label="WelcomeFragment"
+        tools:layout="@layout/fragment_welcome">
+        <action
+            android:id="@+id/action_welcome_to_profile"
+            app:destination="@id/profilFragment" />
+        <action
+            android:id="@+id/action_welcome_to_preferences"
+            app:destination="@id/preferencesFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/preferencesFragment"
+        android:name="com.example.cartidecititapp.PreferencesFragment"
+        android:label="Preferințe"
+        tools:layout="@layout/fragment_preferences" />
+
+    <fragment
+        android:id="@+id/profilFragment"
+        android:name="com.example.cartidecititapp.ProfilFragment"
+        android:label="Profil"
+        tools:layout="@layout/fragment_profile">
+        <action
+            android:id="@+id/action_profile_to_preferences"
+            app:destination="@id/preferencesFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/favoriteFragment"
+        android:name="com.example.cartidecititapp.FavoriteFragment"
+        android:label="Favorite"
+        tools:layout="@layout/fragment_favorite" />
+    <fragment
+        android:id="@+id/toReadFragment"
+        android:name="com.example.cartidecititapp.ToReadFragment"
+        android:label="De citit"
+        tools:layout="@layout/fragment_to_read" />
+    <fragment
+        android:id="@+id/notesFragment"
+        android:name="com.example.cartidecititapp.NotesFragment"
+        android:label="Impresii și Citate" />
+
+</navigation>

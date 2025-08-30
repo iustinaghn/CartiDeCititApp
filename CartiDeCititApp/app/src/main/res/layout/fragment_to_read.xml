@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#FFF0F5">
+
+    <!-- Iconiță carte sus -->
+    <ImageView
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:layout_gravity="center_horizontal"
+        android:src="@drawable/ic_book"
+        android:contentDescription="Carte"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Titlu ecran -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Cărți de citit în viitor 📖"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#6A0DAD"
+        android:layout_gravity="center"
+        android:layout_marginBottom="16dp" />
+
+    <!-- EditText Titlu Carte -->
+    <EditText
+        android:id="@+id/etTitluCarte"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Titlul cărții"
+        android:padding="12dp"
+        android:background="@android:drawable/editbox_background"
+        android:textSize="16sp"
+        android:layout_marginBottom="12dp" />
+
+    <!-- EditText Descriere Carte -->
+    <EditText
+        android:id="@+id/etDescriereCarte"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Perioada"
+        android:padding="12dp"
+        android:background="@android:drawable/editbox_background"
+        android:textSize="16sp"
+        android:minLines="3"
+        android:gravity="top"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Buton Adaugă Carte -->
+    <Button
+        android:id="@+id/btnAdaugaCarte"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Adaugă cartea"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:backgroundTint="#6A0DAD"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Lista cărților salvate -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerToRead"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingTop="8dp" />
+</LinearLayout>

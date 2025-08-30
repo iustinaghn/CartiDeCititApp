@@ -1,0 +1,56 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="#FFF0F0"
+    android:padding="16dp">
+
+    <!-- Container relativ cu ambele butoane în partea de sus -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp">
+
+        <!-- Buton PROFIL (dreapta sus) -->
+        <ImageButton
+            android:id="@+id/btnProfile"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_alignParentEnd="true"
+            android:layout_marginEnd="4dp"
+            android:background="@android:color/transparent"
+            android:contentDescription="Profil"
+            android:src="@android:drawable/ic_menu_myplaces" />
+
+    </RelativeLayout>
+
+    <!-- Emoji cărți -->
+    <TextView
+        android:id="@+id/emojiBooks"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="📚"
+        android:textSize="64sp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Text bun venit -->
+    <TextView
+        android:id="@+id/tvWelcome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/welcome_bubble"
+        android:padding="16dp"
+        android:text="Bine ai venit!"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Lista de cărți -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewCarti"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="8dp" />
+</LinearLayout>
